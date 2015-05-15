@@ -37,3 +37,8 @@ Tentamos organizar nesse tópico o que é dispensável no gerenciamento de uma e
 > Nem toda empresa precisa de funcionários.
 
 TODO
+
+##### Emissão de NFe
+> Nem toda empresa precisa de emitir Nota Fiscal Eletronica
+
+TODO
