@@ -8,7 +8,7 @@ Ao gerir uma empresa, algumas dessas ferramentas são fundamentais e outras opci
 
 Tentamos organizar nesse tópico o que é indispensável no gerenciamento de uma empresa.
 
-##### Gerenciamento de Clientes
+##### Gerenciamento de Clientes/Fornecedores
 > Toda empresa necessita de clientes para vender algum produto/serviço.
 
 O objetivo é dispor telas onde o usuário poderá gerenciar os dados de seus clientes: CPF/CNPJ, Nome/Razão Social, Endereço, Contato
