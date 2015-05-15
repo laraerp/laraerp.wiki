@@ -33,3 +33,7 @@ TODO
 
 Tentamos organizar nesse tópico o que é dispensável no gerenciamento de uma empresa.
 
+##### Gerenciamento de Funcionários
+> Nem toda empresa precisa de funcionários.
+
+TODO
